@@ -17,7 +17,8 @@ debuffs = [
     "Poison",
     "Venom Acid",
     "Creative Shock",
-    "Impaled"
+    "Impaled",
+    "Pharaoh's Curse",
 ]
 
 # User input prompt

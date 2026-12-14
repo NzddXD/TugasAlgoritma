@@ -9,12 +9,12 @@
 # Contoh
 
 # Data
-num = [10, 74, 92, 42, 37, 81]
+num = [10, 60, 20, 40, 30, 50]
 
 # Nested loop
-for index in range(len(num) - 1):
-    for j in range(len(num) - index - 1):
-        if num[j] > num[j + 1]:
-            num[j], num[j + 1] = num[j + 1], num[j]
+for baris in range(len(num) - 1):
+    for kolom in range(len(num) - baris - 1):
+        if num[kolom] > num[kolom + 1]:
+            num[kolom], num[kolom + 1] = num[kolom + 1], num[kolom]
 
 print('Result: ', num)
